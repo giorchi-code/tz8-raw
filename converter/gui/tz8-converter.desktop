@@ -1,0 +1,7 @@
+[Desktop Entry]
+Type=Application
+Name=TZ8 Converter
+Comment=Lumix TZ8 .TZR raw files to DNG
+Exec=tz8-converter %F
+Icon=tz8-converter
+Categories=Graphics;Photography;

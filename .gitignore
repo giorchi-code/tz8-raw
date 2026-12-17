@@ -1,0 +1,17 @@
+# never commit firmware files or photos
+*.bin
+*.dec
+*.zip
+*.exe
+*.TZR
+*.tzr
+*.DNG
+*.dng
+*.JPG
+!docs/images/*.jpg
+out/
+build/
+build*/
+dist/
+__pycache__/
+.DS_Store

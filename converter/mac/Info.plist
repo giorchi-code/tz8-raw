@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <key>CFBundleName</key><string>TZ8 Converter</string>
+  <key>CFBundleDisplayName</key><string>TZ8 Converter</string>
+  <key>CFBundleIdentifier</key><string>org.tz8raw.converter</string>
+  <key>CFBundleVersion</key><string>2.1</string>
+  <key>CFBundleShortVersionString</key><string>2.1</string>
+  <key>CFBundlePackageType</key><string>APPL</string>
+  <key>CFBundleExecutable</key><string>TZ8 Converter</string>
+  <key>CFBundleIconFile</key><string>icon</string>
+  <key>LSMinimumSystemVersion</key><string>11.0</string>
+  <key>NSHighResolutionCapable</key><true/>
+  <key>NSPrincipalClass</key><string>NSApplication</string>
+  <key>CFBundleDevelopmentRegion</key><string>en</string>
+  <key>NSHumanReadableCopyright</key><string>TZ8 RAW project, not affiliated with Panasonic. Includes DNG technology under license by Adobe.</string>
+  <key>CFBundleDocumentTypes</key>
+  <array>
+    <dict>
+      <key>CFBundleTypeName</key><string>TZ8 raw file</string>
+      <key>CFBundleTypeExtensions</key><array><string>tzr</string><string>TZR</string></array>
+      <key>CFBundleTypeRole</key><string>Viewer</string>
+      <key>LSHandlerRank</key><string>Owner</string>
+    </dict>
+  </array>
+</dict>
+</plist>
