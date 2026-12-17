@@ -5,14 +5,18 @@
 A small patch to the camera's own firmware unlocks two hidden quality settings, **RAW+Fine** and
 **RAW+Standard**. With either one, every photo is saved twice: the normal JPEG, and next to it a `.TZR` file
 with the untouched 12-bit sensor data. A converter for Mac, Windows and Linux turns each `.TZR` into a
-standard **DNG** (1.4) with all the metadata of the JPEG, for any raw editor. Tested so far with darktable and
-LibRaw.
+standard **DNG** (1.4) with all the metadata of the JPEG, for any raw editor. Tested so far with darktable,
+LibRaw, Adobe Camera Raw (Photoshop) and macOS Preview.
 
 ![Camera JPEG and the same shot from the raw file](docs/images/jpeg-vs-raw.jpg)
 
 *Same shot. Left: the camera's JPEG, sky burnt out. Right: the raw file of that shot, converted to DNG and
 opened in darktable with default settings. The raw frame is also slightly wider: the camera crops and corrects
 the lens distortion in the JPEG; the DNG keeps the whole sensor.*
+
+| ![Quality menu of the patched TZ8 with the two new RAW+JPEG options](docs/images/menu-raw.jpg) | ![TZ8 shooting screen with the RAW+JPEG icon at the top right](docs/images/shooting-screen.jpg) |
+|:--:|:--:|
+| *The Quality menu after the patch: below Fine and Standard, RAW+Fine and RAW+Standard.* | *Ready to shoot, with RAW+JPEG shown at the top right.* |
 
 > **Unofficial and experimental.** Not made, tested or supported by Panasonic. Changing a camera's firmware
 > can make it stop working. It has been tested on one camera. You use it at your own risk.
