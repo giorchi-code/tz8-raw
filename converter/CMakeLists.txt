@@ -49,6 +49,7 @@ if(TZ8_GUI)
   set(FLTK_USE_SYSTEM_LIBPNG OFF CACHE BOOL "" FORCE)
   set(FLTK_USE_SYSTEM_LIBJPEG OFF CACHE BOOL "" FORCE)
   set(FLTK_USE_SYSTEM_ZLIB OFF CACHE BOOL "" FORCE)
+  set(FLTK_MSVC_RUNTIME_DLL OFF CACHE BOOL "" FORCE)   # same static runtime (/MT) as our code, or MSVC cannot link
   FetchContent_Declare(fltk GIT_REPOSITORY https://github.com/fltk/fltk GIT_TAG release-1.4.5 GIT_SHALLOW TRUE
     PATCH_COMMAND ${CMAKE_COMMAND} -P ${CMAKE_CURRENT_SOURCE_DIR}/cmake/fltk-msvc-math.cmake)
   FetchContent_MakeAvailable(fltk)
