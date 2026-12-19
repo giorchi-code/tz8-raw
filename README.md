@@ -115,6 +115,9 @@ Questions and reports: please use [GitHub Issues](../../issues) or [Discussions]
   directed by the author, who did all the tests on
   the camera.
 - The seed words of the Panasonic firmware obfuscation were published by Siegfried82.
+- The full-program decompilation and firmware map published by iampaulc
+  ([lumix-tz8-firmware-tools](https://github.com/iampaulc/lumix-tz8-firmware-tools)) were a valuable reference for
+  navigating the TZ8 code.
 - The 12-bit Panasonic raw compression is decoded with the same rules as dcraw and LibRaw.
 
 ## License
