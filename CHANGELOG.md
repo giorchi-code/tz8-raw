@@ -1,5 +1,11 @@
 # Changelog
 
+## Patcher update (19 December 2026)
+
+- The patcher finds the official Panasonic file in its folder by itself: just run `python3 tz8raw_patch.py`.
+- Clear messages instead of a Python error when the file is missing or unreadable.
+- The firmware it writes is unchanged (same SHA-256).
+
 ## 1.0 (16 December 2026)
 
 First public version.

@@ -44,9 +44,10 @@ patcher changes it on your computer. Your file comes out byte-identical to the t
 1. Download **TZ8_V11.zip** (Mac) or **TZ8_V11.exe** (Windows) from
    [Panasonic's TZ8/ZS5 firmware page](https://av.jpn.support.panasonic.com/support/global/cs/dsc/download/TZ8_ZS5/index.html)
    and extract `TZ8__V11.bin`.
-2. Run the patcher (Python 3, nothing else to install):
+2. Put it in the patcher folder and run the patcher there (Python 3, nothing else to install). It finds the
+   file by itself:
 
-       python3 patcher/tz8raw_patch.py TZ8__V11.bin
+       python3 tz8raw_patch.py
 
 3. Install `out/TZ8__V11.bin` like any Panasonic update.
 

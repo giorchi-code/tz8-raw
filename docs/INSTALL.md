@@ -26,11 +26,16 @@ accept the license and download the **DMC-TZ8** file (not ZS5):
 
 ## 3. Patch it
 
-Put `tz8raw_patch.py` and `patch-v1.0.json` (folder `patcher/`) in the same folder as the downloaded file, open a
-terminal there (Mac: Terminal; Windows: right-click the folder, "Open in Terminal") and run:
+1. Put the Panasonic file (`TZ8_V11.zip` or `TZ8__V11.bin`) in the patcher folder, next to `tz8raw_patch.py`.
+2. Open a terminal in that folder (Mac: right-click the folder, Services, "New Terminal at Folder";
+   Windows: right-click the folder, "Open in Terminal").
+3. Run:
 
-    python3 tz8raw_patch.py TZ8_V11.zip        # Mac, with the ZIP
-    py tz8raw_patch.py TZ8__V11.bin            # Windows
+       python3 tz8raw_patch.py        # Mac and Linux
+       py tz8raw_patch.py             # Windows
+
+The patcher finds the official file by itself. If the file is somewhere else, type the command, a space, then
+drag the file into the terminal window and press Enter.
 
 It takes a few seconds and ends with:
 
